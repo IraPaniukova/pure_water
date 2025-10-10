@@ -22,6 +22,7 @@ public class Water {
     @ManyToOne
     @JoinColumn(name = "UserId", nullable = false)
     private User user;
+    
     // getters and setters
     public int getId() { return Id; }       
     public void setId(int id) { Id = id; }
